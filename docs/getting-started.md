@@ -96,7 +96,7 @@ PaperClip and Honcho sit behind the `full` Compose profile. A fresh clone only
 runs the default Postgres + model-router slice; the full profile needs upstream
 PaperClip/Honcho/Hermes source trees staged for the Docker build and is not yet
 a one-command local setup. When that profile is fully staged, PaperClip listens
-on its default port 3100. See [ROADMAP.md](../ROADMAP.md).
+on port 3099 by default. See [ROADMAP.md](../ROADMAP.md).
 
 ### 3. Add agents and connect chat surfaces
 
